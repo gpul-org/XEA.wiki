@@ -1,6 +1,3 @@
-Work in progress...
-
-
 ### v0.1 - Users and places
   - User login/logout
   - User registration
